@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jhb2027-v5';
+const CACHE_NAME = 'jhb2027-v6';
 const SHELL = ['./', './index.html', './manifest.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
